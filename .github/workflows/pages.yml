@@ -22,7 +22,7 @@ jobs:
             cat media/news.part* > site/news.mp4
             cat media/trailer.part* > site/trailer.mp4
             echo 'b4980409189b30d5fbb6fccba052fa078c37eb46242d71abe3b9166f9d14e468  site/news.mp4' | sha256sum -c -
-            echo '6e47f15f40954ac0f685c517ccd5829142b0d262c15d03f431eb87e4d5328cca  site/trailer.mp4' | sha256sum -c -
+            echo 'ad2546c6644e5fc093eeb32092554835ba07c6dabd4ca17ceeaa5bb36cc0ce80  site/trailer.mp4' | sha256sum -c -
             test -s site/holler.webp
             test -s site/logo.webp
             test -s site/main.js
