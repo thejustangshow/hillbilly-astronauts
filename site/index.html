@@ -9,12 +9,32 @@
 @media(max-width:800px){header>a.btn{display:flex}nav.open{gap:17px;max-height:80vh;overflow:auto}header nav .back{justify-self:start}}
 @media(max-width:520px){.row .btn{width:100%}.deadline{font-size:15px;text-align:center}footer{flex-wrap:wrap}header>a.btn{font-size:14px;padding:8px}}
 #wtfn{background:radial-gradient(ellipse at 78% 42%,#184584,#100a21 75%);display:flex;align-items:center;justify-content:center;gap:7vw;border-block:3px solid #ff2867}#wtfn div{max-width:540px}#wtfn h2{font-size:clamp(40px,5vw,85px);line-height:1;margin:16px 0}#wtfn video{width:min(32vw,39vh);aspect-ratio:9/16;margin:0;box-shadow:7px 7px #ff2867}#wtfn .tag{font-size:22px;margin-top:20px}@media(max-width:720px){#wtfn{flex-direction:column}#wtfn video{width:min(78vw,42vh)}}
+
+#music{background:radial-gradient(ellipse at top,#40104d,transparent 69%),#090611;text-align:center;border-bottom:2px solid var(--p);padding-block:52px}
+#music h2{font-size:clamp(44px,8vw,106px);margin:14px 0 9px;line-height:.95;color:var(--g);text-shadow:3px 4px #911051}
+#music p{margin:0;font:clamp(23px,3vw,36px) B,sans-serif;text-transform:uppercase}
+#music .tag{color:#ff78c4;letter-spacing:.08em}
+#stage{position:relative;max-width:1050px;margin:26px auto 12px}
+#stage video{width:100%;margin:0}
+#startBand{position:absolute;inset:0;margin:auto;width:max-content;height:max-content}
+#startBand[hidden]{display:none}
+#music small{display:block;margin-top:20px;color:#e2c7df}
+#bandStatus{color:var(--g)}
+#wtfn .after{display:block;color:#ffacd7;margin-top:26px;text-decoration:underline;text-underline-offset:5px}
 </style>
 <header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game><div><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div><p class=intro>The aliens picked the wrong holler. Fight Glowbillies, loot the trailer park and uncover a conspiracy in this backwoods action RPG.</p>
 <div class=row><a class="btn outline" href="#trailer">View gameplay</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a><a hidden id=steam>Wishlist on Steam</a></div><p class=deadline>Live now on Kickstarter, ends Jan 18.</p><div class=price><span>$14.99</span> &nbsp; / &nbsp; Planned PC Early Access &nbsp; / &nbsp; Single-player</div></div></section>
 <section id=trailer><h2>Watch the trailer</h2><video controls playsinline preload="none" aria-label="Hillbilly Astronauts gameplay trailer" poster="poster.jpg" src="trailer.mp4?v=ad2546c6"></video></section>
-<section id=wtfn><div><img width="165" src="station.png" alt="WTFN 13"><div class=tag>Neon Appalachia Evening News</div><h2>Close encounters in Sleazy Acres</h2><p>Residents reported strange lights over the trailer park. Then the cow came down wearing goggles.</p><button class=btn id=tune>Play episode 01 · 26s</button></div><video controls playsinline preload="none" src="news.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video></section>
+<section id=wtfn><div><img width="165" src="station.png" alt="WTFN 13"><div class=tag>Neon Appalachia Evening News</div><h2>Close encounters in Sleazy Acres</h2><p>Residents reported strange lights over the trailer park. Then the cow came down wearing goggles.</p><button class=btn id=tune>Play episode 01 · 26s</button><a class=after href="#music">After Dark · Watch Radioactive STD ↓</a></div><video controls playsinline preload="none" src="news.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video></section>
+<section id="music" aria-labelledby="song">
+<div class="tag">WTFN 13 &nbsp; / &nbsp; After Dark</div>
+<h2 id="song">Radioactive STD</h2>
+<p>White Trash Necromancy</p>
+<div id="stage"><video preload="none" playsinline poster="radio.jpg" aria-label="Radioactive STD by White Trash Necromancy"></video><button id="startBand" class="btn">▶ Play music video · 5:05</button></div>
+<small>Explicit lyrics &nbsp; • &nbsp; Hillbilly Astronauts gameplay</small>
+<div id="bandStatus" role="status"></div>
+</section>
 <section id=classes><h2>Pick your hillbilly</h2><p>Six classes. Six skill trees. One hell of a mess.</p><div id=faces></div><p id=bio aria-live=polite></p></section>
 <section id=world class=split><div><div class=tag>Explore the holler</div><h2>Greed is the disease.</h2><h3>Neon Appalachia is the experiment.</h3><p>Everybody blames the aliens. Funny thing is, the pills showed up before the ship came down. Follow the money from Sleazy Acres to the mansions of Golden Estates.</p><p>Grab a contract from the local paper, track down a missing possum or take a spin on the Holler Coaster. Keep swinging when the ride starts.</p></div><figure><a id=zoom href="p6.webp" target="_blank" rel="noopener"><img id=shot src=p6.webp alt="Booster in the city"></a><figcaption><button aria-label="Previous screenshot" id=prev>←</button><b id=caption aria-live=polite></b><button aria-label="Next screenshot" id=next>→</button></figcaption></figure></section>
 <section id=loot class=split><h2>Drip Factory<br><span style="color:#fff2cb">Buy once. Earn it all.</span></h2><div><h3>Keep your wallet in your pocket.</h3><p>Skins, pets and mounts cost currency you earn by playing. No microtransactions. The planned $14.99 purchase includes future content updates.</p><p>On the year-one roadmap is a trip to the beach with two new classes, the Beach Bum and the Lunch Lady. Co-op is also planned. Timing may change.</p></div></section>
@@ -24,4 +44,4 @@
 <details><summary>Meet the developer — Justin Reeves</summary><p>North Carolina creator Justin Reeves grew up wanting to make games. Now he directs Hillbilly Astronauts, crafts its quests and performs about 70% of the voice work. He works with AI collaborators FR3ND on worldbuilding and art, BC (Claude) on implementation, and Astra on the website.</p></details></section>
 <section id=alerts><h2>Launch updates</h2><p>Get launch news first. Follow us on X, subscribe on YouTube, or back us on Kickstarter for every update.</p><div class=row><a class="btn outline" href="https://x.com/hillbillyUFO">Follow on X</a><a class="btn outline" href="https://youtube.com/@hillbillyastronauts">Subscribe on YouTube</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div></section></main>
 <footer>© 2026 FR3ND Studios<a href="https://youtube.com/@hillbillyastronauts">YouTube</a><a href="#game">Back to top ↑</a></footer>
-<script src=main.js></script></html>
+<script src=main.js></script><script src="band.js"></script></html>
