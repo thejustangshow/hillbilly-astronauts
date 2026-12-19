@@ -36,6 +36,14 @@
 .clip-grid-wide{margin-bottom:24px}
 .clip-grid-wide video{aspect-ratio:16/9}
 .clip-grid-wide .clip-info{flex-wrap:wrap;gap:8px}
+
+.devlog-videos{margin:28px 0 38px}
+.devlog-videos h3{color:var(--g);font-size:clamp(25px,3.4vw,37px);margin:0 0 14px}
+.devlog-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.devlog-list a{display:flex;flex-direction:column;gap:8px;height:100%;padding:14px 16px;background:#1d0b27;border:1px solid #793069;border-left:3px solid var(--p);font:700 17px/1.35 Arial,sans-serif;text-transform:none}
+.devlog-list a:hover,.devlog-list a:focus-visible{color:var(--g);border-color:var(--g)}
+.devlog-list .devlog-meta{font:16px/1 B,sans-serif;text-transform:uppercase;color:#ff9bcf}
+@media(max-width:620px){.devlog-list{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game><div><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div><p class=intro>The aliens picked the wrong holler. Fight Glowbillies, loot the trailer park and uncover a conspiracy in this backwoods action RPG.</p>
@@ -89,6 +97,15 @@
 <section id=world class=split><div><div class=tag>Explore the holler</div><h2>Greed is the disease.</h2><h3>Neon Appalachia is the experiment.</h3><p>Everybody blames the aliens. Funny thing is, the pills showed up before the ship came down. Follow the money from Sleazy Acres to the mansions of Golden Estates.</p><p>Grab a contract from the local paper, track down a missing possum or take a spin on the Holler Coaster. Keep swinging when the ride starts.</p></div><figure><a id=zoom href="p6.webp" target="_blank" rel="noopener"><img id=shot src=p6.webp alt="Booster in the city"></a><figcaption><button aria-label="Previous screenshot" id=prev>←</button><b id=caption aria-live=polite></b><button aria-label="Next screenshot" id=next>→</button></figcaption></figure></section>
 <section id=loot class=split><h2>Drip Factory<br><span style="color:#fff2cb">Buy once. Earn it all.</span></h2><div><h3>Keep your wallet in your pocket.</h3><p>Skins, pets and mounts cost currency you earn by playing. No microtransactions. The planned $14.99 purchase includes future content updates.</p><p>On the year-one roadmap is a trip to the beach with two new classes, the Beach Bum and the Lunch Lady. Co-op is also planned. Timing may change.</p></div></section>
 <section id=diary><div class=tag>FR3ND Studios</div><h2>Dev diary</h2>
+<div class="devlog-videos">
+<h3>Video Dev Diaries</h3>
+<ol class="devlog-list">
+<li><a href="https://www.youtube.com/watch?v=TtX45DvgRkE"><span class="devlog-meta">Dev Diary 1 · 5:12</span><span>I Can't Code. I'm Building an Action RPG With a Team of AIs</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=FhXhaydcHuE"><span class="devlog-meta">Dev Diary 2 · 1:01</span><span>My Game Moved to Unreal Engine 5 and Everything Changed</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=bRJfLJtJPCs"><span class="devlog-meta">Dev Diary 3 · 2:05</span><span>A Pool Hall, a Flamethrower and Clothes That Actually Fit</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=pE7MUArHn14"><span class="devlog-meta">Dev Diary 4 · 4:36</span><span>Watch Episode 4 on YouTube</span></a></li>
+</ol>
+</div>
 <details open><summary>Dispatch 04 — Playtest night</summary><p>The Dark Carnival got a rebuild. You can fight on the Holler Coaster, and the midway has a Cotton Candy Monster problem. Meanwhile, a burning barrel on the road to the junkyard is hiding a possum the size of a bus.</p></details>
 <details><summary>From the airport — Operation Cloudseed</summary><p>Get the tanker to the crop duster, fill it with A-73 and hold the runway for three waves. The Department has some explaining to do.</p></details>
 <details><summary>Meet the developer — Justin Reeves</summary><p>North Carolina creator Justin Reeves grew up wanting to make games. Now he directs Hillbilly Astronauts, crafts its quests and performs about 70% of the voice work. He works with AI collaborators FR3ND on worldbuilding and art, BC (Claude) on implementation, and Astra on the website.</p></details></section>
