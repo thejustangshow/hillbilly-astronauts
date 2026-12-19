@@ -44,10 +44,24 @@
 .devlog-list a:hover,.devlog-list a:focus-visible{color:var(--g);border-color:var(--g)}
 .devlog-list .devlog-meta{font:16px/1 B,sans-serif;text-transform:uppercase;color:#ff9bcf}
 @media(max-width:620px){.devlog-list{grid-template-columns:minmax(0,1fr)}}
+
+#alerts .launch-form{max-width:590px;margin:20px auto}
+.launch-form label{display:block;text-align:left;font-weight:700;margin-bottom:7px}
+.launch-fields{display:flex;gap:12px;align-items:stretch}
+.launch-fields input{flex:1;min-width:0;padding:12px 15px;border:2px solid #914079;background:#190e24;color:#fff6df;font:17px Arial,sans-serif}
+.launch-fields input:focus-visible,.launch-fields button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.launch-form .signup-note{font-size:15px;text-align:left;color:#edcbe2;margin:8px 0 0}
+.launch-form [role=status]{font-size:16px;margin-top:8px;color:var(--g);text-align:left}
+.launch-form [role=status]:empty{display:none}
+.launch-form .signup-extra{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#alerts .launch-links,.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.footer-links a:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+@media(max-width:480px){.launch-fields{flex-direction:column}.launch-fields button{align-self:flex-start}}
+@media(min-width:801px) and (max-width:1150px){header>a.launch-button{display:inline-flex;flex-shrink:0;padding:9px 12px;font-size:17px}header nav .back{display:none}}
 </style>
-<header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
+<header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline launch-button" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game><div><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div><p class=intro>The aliens picked the wrong holler. Fight Glowbillies, loot the trailer park and uncover a conspiracy in this backwoods action RPG.</p>
-<div class=row><a class="btn outline" href="#trailer">View gameplay</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a><a hidden id=steam>Wishlist on Steam</a></div><p class=deadline>Live now on Kickstarter, ends Jan 18.</p><div class=price><span>$14.99</span> &nbsp; / &nbsp; LAUNCHING INTO EARLY ACCESS EARLY 2027 &nbsp; / &nbsp; Single-player</div></div></section>
+<div class=row><a class="btn outline" href="#trailer">View gameplay</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a><a class="btn outline" hidden id=steam>Wishlist on Steam</a></div><p class=deadline>Live now on Kickstarter, ends Jan 18.</p><div class=price><span>$14.99</span> &nbsp; / &nbsp; LAUNCHING INTO EARLY ACCESS EARLY 2027 &nbsp; / &nbsp; PC &nbsp; / &nbsp; Single-player</div><details id="pc-specs" hidden><summary>PC system requirements</summary><div id="pc-specs-list"></div></details></div></section>
 <section id=trailer><h2>Watch the trailer</h2><video controls playsinline preload="none" aria-label="Hillbilly Astronauts: An ARPG by an ARPG Lover, 1080p" poster="poster.jpg" src="trailer-arpg-1080.mp4"></video></section>
 <section id="clips" aria-labelledby="clips-title">
 <h2 id="clips-title">Gameplay Clips</h2>
@@ -109,6 +123,18 @@
 <details open><summary>Dispatch 04 — Playtest night</summary><p>The Dark Carnival got a rebuild. You can fight on the Holler Coaster, and the midway has a Cotton Candy Monster problem. Meanwhile, a burning barrel on the road to the junkyard is hiding a possum the size of a bus.</p></details>
 <details><summary>From the airport — Operation Cloudseed</summary><p>Get the tanker to the crop duster, fill it with A-73 and hold the runway for three waves. The Department has some explaining to do.</p></details>
 <details><summary>Meet the developer — Justin Reeves</summary><p>North Carolina creator Justin Reeves grew up wanting to make games. Now he directs Hillbilly Astronauts, crafts its quests and performs about 70% of the voice work. He works with AI collaborators FR3ND on worldbuilding and art, BC (Claude) on implementation, and Astra on the website.</p></details></section>
-<section id=alerts><h2>Launch updates</h2><p>Get launch news first. Follow us on X, subscribe on YouTube, or back us on Kickstarter for every update.</p><div class=row><a class="btn outline" href="https://x.com/hillbillyUFO">Follow on X</a><a class="btn outline" href="https://youtube.com/@hillbillyastronauts">Subscribe on YouTube</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div></section></main>
-<footer>© 2026 FR3ND Studios<a href="https://youtube.com/@hillbillyastronauts">YouTube</a><a href="#game">Back to top ↑</a></footer>
-<script src=main.js></script><script src="band.js"></script></html>
+<section id=alerts aria-labelledby="launch-title">
+<h2 id="launch-title">Launch updates</h2>
+<p id="launch-signup-intro" hidden>Sign up and we’ll email you when Early Access launches.</p>
+<form class="launch-form" id="launch-signup" action="/api/launch-signup" method="post" hidden>
+<label for="launch-email">Email address</label>
+<div class="launch-fields"><input type="email" id="launch-email" name="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required><button type="submit">Sign up</button></div>
+<div class="signup-extra" aria-hidden="true"><label for="launch-website">Leave this blank</label><input id="launch-website" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="signup-note">We’ll use your address to send launch news. <a href="https://x.com/hillbillyUFO">Contact us on X</a> to be removed from the list.</p>
+<p role="status" id="launch-signup-status"></p>
+</form>
+<p>Follow us on X or subscribe on YouTube for updates from Neon Appalachia.</p>
+<div class="row launch-links"><a class="btn outline" href="https://x.com/hillbillyUFO">Follow on X</a><a class="btn outline" href="https://youtube.com/@hillbillyastronauts">Subscribe on YouTube</a><a class="btn outline" data-social="tiktok" hidden>TikTok</a><a class="btn outline" data-social="instagram" hidden>Instagram</a><a class="btn outline" data-social="facebook" hidden>Facebook</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div>
+</section></main>
+<footer><span>© 2026 FR3ND Studios</span><div class="footer-links"><a href="https://x.com/hillbillyUFO">X</a><a href="https://youtube.com/@hillbillyastronauts">YouTube</a><a data-social="tiktok" hidden>TikTok</a><a data-social="instagram" hidden>Instagram</a><a data-social="facebook" hidden>Facebook</a><a href="/press.html">Press Kit</a><a href="#game">Back to top</a></div></footer>
+<script src=main.js></script><script src="/launch.js"></script><script src="band.js"></script></html>
