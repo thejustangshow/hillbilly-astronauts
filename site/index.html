@@ -21,11 +21,51 @@
 #music small{display:block;margin-top:20px;color:#e2c7df}
 #bandStatus{color:var(--g)}
 #wtfn .after{display:block;color:#ffacd7;margin-top:26px;text-decoration:underline;text-underline-offset:5px}
+
+#clips{background:radial-gradient(ellipse at top,#32103d,transparent 75%),#12091c;padding-block:56px;border-bottom:1px solid #622059}
+#clips h2{margin:0 auto 24px;max-width:1000px;font-size:clamp(40px,6vw,70px);color:var(--g);text-shadow:3px 3px #911051}
+.clip-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.clip-card{background:#1d0b27;border:1px solid #793069;border-bottom:3px solid var(--p);min-width:0}
+.clip-card video{width:100%;aspect-ratio:4/5;object-fit:contain;display:block;margin:0;box-shadow:none}
+.clip-info{padding:14px 16px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.clip-info h3{font-size:clamp(18px,2.5vw,25px);line-height:1.1;margin:0;cursor:auto}
+.clip-info span{font-size:14px;color:#e7c9de;white-space:nowrap}
+@media(max-width:750px){.clip-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:480px){.clip-grid{grid-template-columns:minmax(0,1fr)}#clips{padding-block:40px}}
 </style>
-<header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
+<header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game><div><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div><p class=intro>The aliens picked the wrong holler. Fight Glowbillies, loot the trailer park and uncover a conspiracy in this backwoods action RPG.</p>
 <div class=row><a class="btn outline" href="#trailer">View gameplay</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a><a hidden id=steam>Wishlist on Steam</a></div><p class=deadline>Live now on Kickstarter, ends Jan 18.</p><div class=price><span>$14.99</span> &nbsp; / &nbsp; LAUNCHING INTO EARLY ACCESS EARLY 2027 &nbsp; / &nbsp; Single-player</div></div></section>
 <section id=trailer><h2>Watch the trailer</h2><video controls playsinline preload="none" aria-label="Hillbilly Astronauts gameplay trailer" poster="poster.jpg" src="trailer.mp4?v=ad2546c6"></video></section>
+<section id="clips" aria-labelledby="clips-title">
+<h2 id="clips-title">Gameplay Clips</h2>
+<div class="clip-grid">
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-snowbilly" poster="clip-snowbilly.jpg" src="clip-snowbilly.mp4"></video>
+  <div class="clip-info"><h3 id="label-snowbilly">The Abominable Snowbilly</h3><span>16 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-six-classes" poster="clip-six-classes.jpg" src="clip-six-classes.mp4"></video>
+  <div class="clip-info"><h3 id="label-six-classes">Six Playable Classes</h3><span>16 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-neon-appalachia" poster="clip-neon-appalachia.jpg" src="clip-neon-appalachia.mp4"></video>
+  <div class="clip-info"><h3 id="label-neon-appalachia">Welcome to Neon Appalachia</h3><span>16 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-government-experiment" poster="clip-government-experiment.jpg" src="clip-government-experiment.mp4"></video>
+  <div class="clip-info"><h3 id="label-government-experiment">The Government Experiment</h3><span>30 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-before-and-now" poster="clip-before-and-now.jpg" src="clip-before-and-now.mp4"></video>
+  <div class="clip-info"><h3 id="label-before-and-now">Chainsaw Combat, Then and Now</h3><span>10 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-pastor-vs-ufo" poster="clip-pastor-vs-ufo.jpg" src="clip-pastor-vs-ufo.mp4"></video>
+  <div class="clip-info"><h3 id="label-pastor-vs-ufo">Pastor Biggun vs. UFO</h3><span>24 sec</span></div>
+</article>
+</div>
+</section>
 <section id=wtfn><div><img width="165" src="station.png" alt="WTFN 13"><div class=tag>Neon Appalachia Evening News</div><h2>Close encounters in Sleazy Acres</h2><p>Residents reported strange lights over the trailer park. Then the cow came down wearing goggles.</p><button class=btn id=tune>Play episode 01 · 26s</button><a class=after href="#music">After Dark · Watch Radioactive STD ↓</a></div><video controls playsinline preload="none" src="news.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video></section>
 <section id="music" aria-labelledby="song">
 <div class="tag">WTFN 13 &nbsp; / &nbsp; After Dark</div>
