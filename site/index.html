@@ -32,6 +32,10 @@
 .clip-info span{font-size:14px;color:#e7c9de;white-space:nowrap}
 @media(max-width:750px){.clip-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:480px){.clip-grid{grid-template-columns:minmax(0,1fr)}#clips{padding-block:40px}}
+
+.clip-grid-wide{margin-bottom:24px}
+.clip-grid-wide video{aspect-ratio:16/9}
+.clip-grid-wide .clip-info{flex-wrap:wrap;gap:8px}
 </style>
 <header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game><div><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div><p class=intro>The aliens picked the wrong holler. Fight Glowbillies, loot the trailer park and uncover a conspiracy in this backwoods action RPG.</p>
@@ -39,11 +43,21 @@
 <section id=trailer><h2>Watch the trailer</h2><video controls playsinline preload="none" aria-label="Hillbilly Astronauts gameplay trailer" poster="poster.jpg" src="trailer.mp4?v=ad2546c6"></video></section>
 <section id="clips" aria-labelledby="clips-title">
 <h2 id="clips-title">Gameplay Clips</h2>
-<div class="clip-grid">
+<div class="clip-grid clip-grid-wide">
 <article class="clip-card">
-  <video controls playsinline preload="none" aria-labelledby="label-snowbilly" poster="clip-snowbilly.jpg" src="clip-snowbilly.mp4"></video>
-  <div class="clip-info"><h3 id="label-snowbilly">The Abominable Snowbilly</h3><span>16 sec</span></div>
+  <video controls playsinline preload="none" aria-labelledby="label-snowbilly" poster="clip-snowbilly-1080.jpg" src="clip-snowbilly-1080.mp4"></video>
+  <div class="clip-info"><h3 id="label-snowbilly">The Abominable Snowbilly</h3><span>1080p · 1 min</span></div>
 </article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-sleazy-acres" poster="clip-sleazy-acres-1080.jpg" src="clip-sleazy-acres-1080.mp4"></video>
+  <div class="clip-info"><h3 id="label-sleazy-acres">Sleazy Acres Flyover</h3><span>1080p · 12 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-pastor-vs-ufo" poster="clip-pastor-vs-ufo-1080.jpg" src="clip-pastor-vs-ufo-1080.mp4"></video>
+  <div class="clip-info"><h3 id="label-pastor-vs-ufo">Pastor Biggun vs. UFO</h3><span>1080p · 24 sec</span></div>
+</article>
+</div>
+<div class="clip-grid">
 <article class="clip-card">
   <video controls playsinline preload="none" aria-labelledby="label-six-classes" poster="clip-six-classes.jpg" src="clip-six-classes.mp4"></video>
   <div class="clip-info"><h3 id="label-six-classes">Six Playable Classes</h3><span>16 sec</span></div>
@@ -59,10 +73,6 @@
 <article class="clip-card">
   <video controls playsinline preload="none" aria-labelledby="label-before-and-now" poster="clip-before-and-now.jpg" src="clip-before-and-now.mp4"></video>
   <div class="clip-info"><h3 id="label-before-and-now">Chainsaw Combat, Then and Now</h3><span>10 sec</span></div>
-</article>
-<article class="clip-card">
-  <video controls playsinline preload="none" aria-labelledby="label-pastor-vs-ufo" poster="clip-pastor-vs-ufo.jpg" src="clip-pastor-vs-ufo.mp4"></video>
-  <div class="clip-info"><h3 id="label-pastor-vs-ufo">Pastor Biggun vs. UFO</h3><span>24 sec</span></div>
 </article>
 </div>
 </section>
