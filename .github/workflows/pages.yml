@@ -21,6 +21,8 @@ jobs:
           if [ -f site/index.html ]; then
             cat media/news.part* > site/news.mp4
             cat media/trailer.part* > site/trailer.mp4
+            cat media/radioactive-web.part* > site/radioactive-std.mp4
+            echo '877e8706a16dda097607c71d98d0bf81d1778755b063b09df2e7b10ff15c5f4d  site/radioactive-std.mp4' | sha256sum -c -
             echo 'b4980409189b30d5fbb6fccba052fa078c37eb46242d71abe3b9166f9d14e468  site/news.mp4' | sha256sum -c -
             echo 'ad2546c6644e5fc093eeb32092554835ba07c6dabd4ca17ceeaa5bb36cc0ce80  site/trailer.mp4' | sha256sum -c -
             test -s site/holler.webp

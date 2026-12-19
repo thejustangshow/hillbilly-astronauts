@@ -98,14 +98,27 @@
 </article>
 </div>
 </section>
-<section id=wtfn><div><img width="165" src="station.png" alt="WTFN 13"><div class=tag>Neon Appalachia Evening News</div><h2>Close encounters in Sleazy Acres</h2><p>Residents reported strange lights over the trailer park. Then the cow came down wearing goggles.</p><button class=btn id=tune>Play episode 01 · 26s</button><a class=after href="#music">After Dark · Watch Radioactive STD ↓</a></div><video controls playsinline preload="none" src="news.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video></section>
+<section id="wtfn" aria-labelledby="wtfn-title">
+<div>
+<img width="165" src="station.png" alt="WTFN 13"><div class="tag">Neon Appalachia Evening News</div>
+<h2 id="wtfn-title">Close encounters in Sleazy Acres</h2>
+<p>Residents reported strange lights over the trailer park. Then the cow came down wearing goggles.</p>
+<button class="btn" id="tune" type="button" aria-controls="wtfn-episode" hidden>Play episode 01 · 26s</button>
+<p id="episodeStatus" role="status" hidden>We couldn’t play the episode here. <a href="/wtfn-episode-01.mp4">Open episode 01 directly</a>.</p>
+<a class="after" href="#music">After Dark · Watch Radioactive STD</a>
+</div>
+<video id="wtfn-episode" controls playsinline preload="none" src="/wtfn-episode-01.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video>
+</section>
 <section id="music" aria-labelledby="song">
 <div class="tag">WTFN 13 &nbsp; / &nbsp; After Dark</div>
 <h2 id="song">Radioactive STD</h2>
 <p>White Trash Necromancy</p>
-<div id="stage"><video preload="none" playsinline poster="radio.jpg" aria-label="Radioactive STD by White Trash Necromancy"></video><button id="startBand" class="btn">▶ Play music video · 5:05</button></div>
+<div id="stage">
+<video id="radioactive-video" controls playsinline preload="none" src="/radioactive-std.mp4" poster="radio.jpg" aria-label="Radioactive STD by White Trash Necromancy"></video>
+<button id="startBand" class="btn" type="button" aria-controls="radioactive-video" hidden>Play music video · 5:05</button>
+</div>
 <small>Explicit lyrics &nbsp; • &nbsp; Hillbilly Astronauts gameplay</small>
-<div id="bandStatus" role="status"></div>
+<div id="bandStatus" role="status" hidden>We couldn’t play the video here. <a href="/radioactive-std.mp4">Open the music video directly</a>.</div>
 </section>
 <section id=classes><h2>Pick your hillbilly</h2><p>Six classes. Six skill trees. One hell of a mess.</p><div id=faces></div><p id=bio aria-live=polite></p></section>
 <section id=world class=split><div><div class=tag>Explore the holler</div><h2>Greed is the disease.</h2><h3>Neon Appalachia is the experiment.</h3><p>Everybody blames the aliens. Funny thing is, the pills showed up before the ship came down. Follow the money from Sleazy Acres to the mansions of Golden Estates.</p><p>Grab a contract from the local paper, track down a missing possum or take a spin on the Holler Coaster. Keep swinging when the ride starts.</p></div><figure><a id=zoom href="p6.webp" target="_blank" rel="noopener"><img id=shot src=p6.webp alt="Booster in the city"></a><figcaption><button aria-label="Previous screenshot" id=prev>←</button><b id=caption aria-live=polite></b><button aria-label="Next screenshot" id=next>→</button></figcaption></figure></section>
@@ -137,4 +150,4 @@
 <div class="row launch-links"><a class="btn outline" href="https://x.com/thejustangshow">Follow on X</a><a class="btn outline" href="https://youtube.com/@hillbillyastronauts">Subscribe on YouTube</a><a class="btn outline" data-social="tiktok" hidden>TikTok</a><a class="btn outline" data-social="instagram" hidden>Instagram</a><a class="btn outline" data-social="facebook" hidden>Facebook</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div>
 </section></main>
 <footer><span>© 2026 FR3ND Studios</span><div class="footer-links"><a href="https://x.com/thejustangshow">X</a><a href="https://youtube.com/@hillbillyastronauts">YouTube</a><a data-social="tiktok" hidden>TikTok</a><a data-social="instagram" hidden>Instagram</a><a data-social="facebook" hidden>Facebook</a><a href="/press.html">Press Kit</a><a href="#game">Back to top</a></div></footer>
-<script src=main.js></script><script src="/launch.js"></script><script src="band.js"></script></html>
+<script src="/main.js?v=wtfn-players"></script><script src="/launch.js"></script></html>

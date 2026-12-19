@@ -20,8 +20,43 @@ $('#prev').onclick=()=>show(-1)
 show(0)
 const steamURL = '' // Set to the published store URL to enable the wishlist button.
 if(steamURL){const b=$('#steam');b.href=steamURL;b.className='btn outline';b.hidden=false}
-const episode=$('#wtfn video')
-$('#tune').onclick=()=>{episode.scrollIntoView({block:'center'});if(episode.paused)episode.play().catch(()=>episode.focus());else episode.pause()}
-episode.onplay=()=>$('#tune').textContent='Pause episode'
-episode.onpause=()=>$('#tune').textContent=episode.ended?'Replay episode 01':'Resume episode'
+function wireWTFNPlayer(video, button, status, overlay = false) {
+  const playLabel = button.textContent;
+  button.hidden = false;
+  const showError = () => {
+    status.hidden = false;
+    if (overlay) button.hidden = true;
+  };
+  video.addEventListener('error', showError);
+  video.addEventListener('playing', () => {
+    status.hidden = true;
+    if (overlay) button.hidden = true;
+    else button.textContent = 'Pause episode';
+  });
+  if (!overlay) {
+    video.addEventListener('pause', () => {
+      button.textContent = video.ended ? 'Replay episode 01' : 'Resume episode';
+    });
+  }
+  button.addEventListener('click', async () => {
+    if (!video.paused && !video.ended) {
+      video.pause();
+      return;
+    }
+    if (!overlay) video.scrollIntoView({ block: 'nearest' });
+    status.hidden = true;
+    button.disabled = true;
+    try {
+      await video.play();
+    } catch {
+      button.textContent = playLabel;
+      showError();
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
+wireWTFNPlayer($('#wtfn-episode'), $('#tune'), $('#episodeStatus'));
+wireWTFNPlayer($('#radioactive-video'), $('#startBand'), $('#bandStatus'), true);
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==v)other.pause()})))
