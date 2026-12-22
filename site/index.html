@@ -60,10 +60,12 @@
 @media(min-width:801px) and (max-width:1150px){header>a.launch-button{display:inline-flex;flex-shrink:0;padding:9px 12px;font-size:17px}header nav .back{display:none}}
 
 /* Launch-first layout: preserve the neon palette and original artwork. */
-#game{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(32px,5vw,76px) 7% clamp(45px,6vw,90px);background:linear-gradient(90deg,rgba(9,3,23,.88) 0%,rgba(9,3,23,.74) 50%,rgba(9,3,23,.52) 100%),url(holler.webp) center top/cover no-repeat}
-#game h1 img{width:min(100%,470px);margin:0}
+#alerts .launch-form{display:block;max-width:min(590px,100%);margin:20px auto}
+#alerts .signup-note{overflow-wrap:anywhere}
+#game{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,4vw,58px) 7% clamp(35px,4.5vw,65px);background:linear-gradient(90deg,rgba(9,3,23,.88) 0%,rgba(9,3,23,.74) 50%,rgba(9,3,23,.52) 100%),url(holler.webp) center top/cover no-repeat}
+#game h1 img{width:min(100%,365px);margin:0}
 #game .tag{margin:12px 0 8px;font-size:clamp(18px,2vw,30px)}
-.hero-hook{font:clamp(32px,3.5vw,60px)/.98 B,sans-serif;text-transform:uppercase;margin:12px 0 0;color:#fff6df;text-shadow:3px 3px #791c62;max-width:15ch}
+.hero-hook{font:clamp(30px,3.2vw,50px)/.98 B,sans-serif;text-transform:uppercase;margin:12px 0 0;color:#fff6df;text-shadow:3px 3px #791c62;max-width:100%}
 #game .intro{width:auto;max-width:48ch;font-size:clamp(16px,1.3vw,21px);margin:14px 0 20px}
 .hero-features{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px}
 .hero-features li{font:18px/1 B,sans-serif;text-transform:uppercase;letter-spacing:.025em;padding:8px 11px;border:1px solid #ff299d;background:#1c0b28de;color:#fff6df}
@@ -81,16 +83,16 @@
 .hero-links a{font:17px/1.3 B,sans-serif;color:var(--g);text-decoration:underline;text-underline-offset:3px}
 .hero-links a:focus-visible,.hero-actions a:focus-visible{outline:2px solid var(--g);outline-offset:4px}
 @media(min-width:801px) and (max-width:1100px){#game{padding-inline:5%;gap:24px}.hero-actions .btn{font-size:17px;padding:12px 13px}}
-@media(max-width:800px){#game{grid-template-columns:minmax(0,1fr);background:linear-gradient(180deg,#09031755 0%,#090317e8 36%,#100819 85%),url(holler.webp) center top/auto 460px no-repeat;padding:clamp(42px,10vw,80px) 6% 48px;gap:25px}#game h1 img{width:min(100%,400px)}#game .tag{font-size:22px;letter-spacing:2px}#game .intro{font-size:17px;margin-bottom:15px}.hero-features{margin-bottom:18px}.hero-features li{font-size:16px}#game .price{font-size:16px}#trailer.hero-trailer{padding:10px 10px 14px}}
-@media(max-width:520px){.hero-actions .btn{width:100%;min-height:44px}#game .deadline{text-align:left}.hero-hook{font-size:clamp(32px,9vw,44px)}}
+@media(max-width:800px){#game{grid-template-columns:minmax(0,1fr);background:linear-gradient(180deg,#09031755 0%,#090317e8 36%,#100819 85%),url(holler.webp) center top/auto 460px no-repeat;padding:clamp(24px,6vw,48px) 6% 40px;gap:20px}#game h1 img{width:min(100%,270px)}#game .tag{font-size:18px;letter-spacing:2px}#game .intro{font-size:16px;margin:10px 0 14px}.hero-features{margin-bottom:14px;gap:6px}.hero-features li{font-size:15px;padding:6px 8px}#game .price{font-size:16px}#trailer.hero-trailer{padding:10px 10px 14px}}
+@media(max-width:520px){.hero-actions .btn{width:100%;min-height:44px}#game .deadline{text-align:left}.hero-hook{font-size:clamp(28px,7.5vw,37px)}}
 
 </style>
 <header><a href="#game"><img src=logo.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline launch-button" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header>
 <main><section id=game aria-label="Hillbilly Astronauts introduction">
 <div class="hero-copy"><h1><img src=logo.webp alt="Hillbilly Astronauts"></h1><div class=tag>Welcome to Neon Appalachia</div>
 <p class="hero-hook">The aliens picked the wrong holler.</p>
-<p class=intro>Hack, slash and loot your way through a radioactive Appalachian backwoods. Choose your class, build your own fighting style, and uncover a conspiracy in this darkly comic action RPG.</p>
-<ul class="hero-features" aria-label="Game features"><li>6 playable classes</li><li>Loot-driven combat</li><li>Buy once. No microtransactions.</li></ul>
+<p class=intro>Choose your class, fight Glowbillies, collect absurd loot and uncover an alien conspiracy in this darkly comic Appalachian action RPG.</p>
+<ul class="hero-features" aria-label="Game features"><li>6 playable classes</li><li>Loot-driven combat</li><li>No microtransactions</li></ul>
 <div class="row hero-actions"><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a><a class="btn signup-cta" href="#alerts">Get launch updates</a><a class="btn outline" hidden id=steam>Wishlist on Steam</a></div>
 <p class=deadline>Live now on Kickstarter.</p>
 <div class=price><span>$14.99</span> &nbsp; / &nbsp; LAUNCHING INTO EARLY ACCESS EARLY 2027 &nbsp; / &nbsp; PC &nbsp; / &nbsp; Single-player</div><details id="pc-specs" hidden><summary>PC system requirements</summary><div id="pc-specs-list"></div></details>
