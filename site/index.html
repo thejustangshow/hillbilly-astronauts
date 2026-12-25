@@ -10,15 +10,16 @@
 @media(max-width:520px){.row .btn{width:100%}.deadline{font-size:15px;text-align:center}footer{flex-wrap:wrap}header>a.btn{font-size:14px;padding:8px}}
 #wtfn{background:radial-gradient(ellipse at 78% 42%,#184584,#100a21 75%);display:flex;align-items:center;justify-content:center;gap:7vw;border-block:3px solid #ff2867}#wtfn div{max-width:540px}#wtfn h2{font-size:clamp(40px,5vw,85px);line-height:1;margin:16px 0}#wtfn video{width:min(32vw,39vh);aspect-ratio:9/16;margin:0;box-shadow:7px 7px #ff2867}#wtfn .tag{font-size:22px;margin-top:20px}@media(max-width:720px){#wtfn{flex-direction:column}#wtfn video{width:min(78vw,42vh)}}
 
-#music{background:radial-gradient(ellipse at top,#40104d,transparent 69%),#090611;text-align:center;border-bottom:2px solid var(--p);padding-block:52px}
-#music h2{font-size:clamp(44px,8vw,106px);margin:14px 0 9px;line-height:.95;color:var(--g);text-shadow:3px 4px #911051}
-#music p{margin:0;font:clamp(23px,3vw,36px) B,sans-serif;text-transform:uppercase}
-#music .tag{color:#ff78c4;letter-spacing:.08em}
+#music,.band-video{background:radial-gradient(ellipse at top,#40104d,transparent 69%),#090611;text-align:center;border-bottom:2px solid var(--p);padding-block:52px}
+#music h2,.band-video h2{font-size:clamp(44px,8vw,106px);margin:14px 0 9px;line-height:.95;color:var(--g);text-shadow:3px 4px #911051}
+#music p,.band-video p{margin:0;font:clamp(23px,3vw,36px) B,sans-serif;text-transform:uppercase}
+#music .tag,.band-video .tag{color:#ff78c4;letter-spacing:.08em}
 #stage{position:relative;max-width:1050px;margin:26px auto 12px}
 #stage video{width:100%;margin:0}
+.band-video video{display:block;width:100%;max-width:1050px;margin:26px auto 12px;aspect-ratio:16/9;background:#000}
 #startBand{position:absolute;inset:0;margin:auto;width:max-content;height:max-content}
 #startBand[hidden]{display:none}
-#music small{display:block;margin-top:20px;color:#e2c7df}
+#music small,.band-video small{display:block;margin-top:20px;color:#e2c7df}
 #bandStatus{color:var(--g)}
 #wtfn .after{display:block;color:#ffacd7;margin-top:26px;text-decoration:underline;text-underline-offset:5px}
 
@@ -164,6 +165,14 @@
 </div>
 <video id="wtfn-episode" controls playsinline preload="none" src="/wtfn-episode-01.mp4" poster="news.jpg" aria-label="WTFN 13 episode 1"></video>
 </section>
+<section id="head-back-south" class="band-video" aria-labelledby="hbs-title">
+<div class="tag">New music video &nbsp; / &nbsp; 60 FPS</div>
+<h2 id="hbs-title">Head Back South</h2>
+<p>Glue Sniffin Sonuvabitch</p>
+<video id="hbs-video" controls playsinline preload="none" poster="/head-back-south/poster.jpg" aria-label="Head Back South by Glue Sniffin Sonuvabitch"></video>
+<small>Explicit lyrics &nbsp; • &nbsp; Hillbilly Astronauts gameplay and art &nbsp; • &nbsp; 5:16</small>
+<div id="hbsStatus" role="status" hidden>We couldn’t play the video here. Refresh the page to try again.</div>
+</section>
 <section id="music" aria-labelledby="song">
 <div class="tag">WTFN 13 &nbsp; / &nbsp; After Dark</div>
 <h2 id="song">Radioactive STD</h2>
@@ -205,4 +214,4 @@
 <div class="row launch-links"><a class="btn outline" href="https://x.com/thejustangshow">Follow on X</a><a class="btn outline" href="https://youtube.com/@hillbillyastronauts">Subscribe on YouTube</a><a class="btn outline" data-social="tiktok" hidden>TikTok</a><a class="btn outline" data-social="instagram" hidden>Instagram</a><a class="btn outline" data-social="facebook" hidden>Facebook</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div>
 </section></main>
 <footer><span>© 2026 FR3ND Studios</span><div class="footer-links"><a href="https://x.com/thejustangshow">X</a><a href="https://youtube.com/@hillbillyastronauts">YouTube</a><a data-social="tiktok" hidden>TikTok</a><a data-social="instagram" hidden>Instagram</a><a data-social="facebook" hidden>Facebook</a><a href="/press.html">Press Kit</a><a href="#game">Back to top</a></div></footer>
-<script src="/main.js?v=wtfn-players"></script><script src="/launch.js"></script></html>
+<script src="/main.js?v=wtfn-players"></script><script src="/hbs-player.js"></script><script src="/launch.js"></script></html>
