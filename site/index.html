@@ -33,6 +33,10 @@
 @media(max-width:750px){.clip-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:480px){.clip-grid{grid-template-columns:minmax(0,1fr)}#clips{padding-block:40px}}
 
+#clips .clip-new{max-width:1000px;margin:0 auto 14px;font-size:clamp(25px,3.4vw,37px);color:#ff78c4}
+.clip-grid-tall{margin-bottom:24px}
+.clip-grid-tall video{aspect-ratio:9/16}
+.clip-grid-tall .clip-info{flex-wrap:wrap;gap:8px}
 .clip-grid-wide{margin-bottom:24px}
 .clip-grid-wide video{aspect-ratio:16/9}
 .clip-grid-wide .clip-info{flex-wrap:wrap;gap:8px}
@@ -101,6 +105,21 @@
 </section>
 <section id="clips" aria-labelledby="clips-title">
 <h2 id="clips-title">Gameplay Clips</h2>
+<h3 class="clip-new">New at 60 FPS</h3>
+<div class="clip-grid clip-grid-tall">
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-rigor-morris-60" poster="clip-rigor-morris-60.jpg" src="clip-rigor-morris-60.mp4"></video>
+  <div class="clip-info"><h3 id="label-rigor-morris-60">Rigor Morris: Sketch to Boss</h3><span>60 fps · 21 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-mother-mire-60" poster="clip-mother-mire-60.jpg" src="clip-mother-mire-60.mp4"></video>
+  <div class="clip-info"><h3 id="label-mother-mire-60">Mother Mire’s House Has Legs</h3><span>60 fps · 17 sec</span></div>
+</article>
+<article class="clip-card">
+  <video controls playsinline preload="none" aria-labelledby="label-booster-60" poster="clip-booster-60.jpg" src="clip-booster-60.mp4"></video>
+  <div class="clip-info"><h3 id="label-booster-60">The Booster Hits the Carnival</h3><span>60 fps · 17 sec</span></div>
+</article>
+</div>
 <div class="clip-grid clip-grid-wide">
 <article class="clip-card">
   <video controls playsinline preload="none" aria-labelledby="label-snowbilly" poster="clip-snowbilly-1080.jpg" src="clip-snowbilly-1080.mp4"></video>
