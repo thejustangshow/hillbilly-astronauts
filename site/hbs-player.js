@@ -68,7 +68,8 @@
         try {
           for (;;) {
             const t = video.currentTime;
-            const next = segs.find(s => !s.state && s.end > t && s.start < t + 25);
+            const ahead = video.paused && !t ? 9 : 25;   // just the first few seconds until someone presses play
+            const next = segs.find(s => !s.state && s.end > t && s.start < t + ahead);
             if (!next) break;
             const data = await load(next.url, next);
             if (t > 40) {               // free what was already watched
@@ -90,7 +91,7 @@
         const t = video.currentTime, seg = current && current.seg;
         if (seg && (seg.end <= t || seg.start >= t + 25)) { skipped = true; current.ctl.abort(); }
       });
-      ['timeupdate', 'seeking', 'waiting'].forEach(e => video.addEventListener(e, pump));
+      ['play', 'timeupdate', 'seeking', 'waiting'].forEach(e => video.addEventListener(e, pump));
       pump();
     } catch (e) {
       document.getElementById('hbsStatus').hidden = false;
