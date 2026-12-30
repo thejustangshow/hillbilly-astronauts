@@ -91,8 +91,27 @@
 @media(max-width:800px){#game{grid-template-columns:minmax(0,1fr);background:linear-gradient(180deg,#09031755 0%,#090317e8 36%,#100819 85%),url(holler.webp) center top/auto 460px no-repeat;padding:clamp(24px,6vw,48px) 6% 40px;gap:20px}#game h1 img{width:min(100%,270px)}#game .tag{font-size:18px;letter-spacing:2px}#game .intro{font-size:16px;margin:10px 0 14px}.hero-features{margin-bottom:14px;gap:6px}.hero-features li{font-size:15px;padding:6px 8px}#game .price{font-size:16px}.hero-trailer{padding:10px 10px 14px}}
 @media(max-width:520px){.hero-actions .btn{width:100%;min-height:44px}#game .deadline{text-align:left}.hero-hook{font-size:clamp(28px,7.5vw,37px)}}
 
-.cover-banner{position:relative;background:#0e0816;border-bottom:3px solid var(--p);line-height:0}.cover-banner img.art{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:78vh;object-fit:cover;object-position:50% 34%}.cover-banner img.ttl{position:absolute;left:3%;top:4%;width:min(40%,640px);filter:drop-shadow(0 0 16px #0e041a)}.cover-banner h1{margin:0}.cover-banner img.ttl{margin:0}@media(max-width:800px){.cover-banner img.art{aspect-ratio:8/5;object-position:50% 40%}.cover-banner img.ttl{width:46%;left:2%;top:3%}}</style>
-<header><a href="#game"><img src=logo-pink.webp alt="Hillbilly Astronauts home"></a><nav><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline launch-button" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header><div class="cover-banner"><img class="art" src="cover-heroes.webp" alt="The six heroes of Hillbilly Astronauts under a flying saucer"><h1><img class="ttl" src="logo-pink.webp" alt="Hillbilly Astronauts"></h1></div>
+.cover-banner{position:relative;background:#0e0816;border-bottom:3px solid var(--p);line-height:0}.cover-banner img.art{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:78vh;object-fit:cover;object-position:50% 34%}.cover-banner img.ttl{position:absolute;left:3%;top:4%;width:min(40%,640px);filter:drop-shadow(0 0 16px #0e041a)}.cover-banner h1{margin:0}.cover-banner img.ttl{margin:0}@media(max-width:800px){.cover-banner img.art{aspect-ratio:8/5;object-position:50% 40%}.cover-banner img.ttl{width:46%;left:2%;top:3%}}
+#vote{background:radial-gradient(ellipse at top,#40104d,transparent 70%),#0d0615;text-align:center;border-bottom:3px solid var(--p);padding-block:56px;scroll-margin-top:0}
+#vote h2{font-size:clamp(40px,7vw,92px);line-height:.95;color:var(--g);text-shadow:3px 4px #911051;margin:12px 0}
+#vote .tag{color:#ff78c4}
+#vote>p{max-width:640px;margin:0 auto 26px;font-size:19px}
+.vote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:1000px;margin:0 auto}
+.vote-card{background:#1d0b27;border:2px solid #793069;border-bottom:5px solid var(--p);padding-bottom:24px;display:flex;flex-direction:column;align-items:center}
+.vote-card.picked{border-color:var(--g);box-shadow:0 0 34px #bdff0055}
+.vote-card img{display:block;width:100%;height:auto}
+.vote-card h3{font-size:clamp(27px,4vw,46px);margin:20px 12px 8px;color:#fff6df}
+.vote-card p{margin:0 18px 18px;flex:1}
+.vote-card button:disabled{opacity:.6;cursor:wait}
+.vote-card button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.vote-bar{position:relative;align-self:stretch;margin:0 18px 18px;height:34px;background:#0e0816;border:1px solid #793069}
+.vote-bar i{position:absolute;inset:0 auto 0 0;background:var(--p)}
+.vote-card.picked .vote-bar i{background:#6f9600}
+.vote-bar b{position:relative;line-height:32px;text-shadow:0 1px 3px #000}
+#vote #vote-status{min-height:30px;margin:24px auto 0;color:var(--g);font-weight:700}
+#vote .vote-note{font-size:14px;color:#e2c7df;margin:10px auto 0}
+@media(max-width:560px){.vote-grid{gap:10px}.vote-card p{font-size:14px;line-height:1.4;margin:0 8px 14px}.vote-card button{padding:12px 9px;font-size:16px}.vote-bar{margin-inline:8px}.vote-card{padding-bottom:16px}.vote-card h3{margin-inline:4px}}</style>
+<header><a href="#game"><img src=logo-pink.webp alt="Hillbilly Astronauts home"></a><nav><a href="#vote">Vote</a><a href="#clips">Clips</a><a href="#wtfn">WTFN 13</a><a href="#classes">Classes</a><a href="#world">World</a><a href="#loot">Drip Factory</a><a href="#diary">Dev diary</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></nav><a class="btn outline launch-button" href="#alerts">Launch updates</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></header><div class="cover-banner"><img class="art" src="cover-heroes.webp" alt="The six heroes of Hillbilly Astronauts under a flying saucer"><h1><img class="ttl" src="logo-pink.webp" alt="Hillbilly Astronauts"></h1></div>
 <main><section id=game aria-label="Hillbilly Astronauts introduction">
 <div class="hero-copy"><div class=tag>Welcome to Neon Appalachia</div>
 <p class="hero-hook">The aliens picked the wrong holler.</p>
@@ -103,6 +122,16 @@
 <div class=price><span>$14.99</span> &nbsp; / &nbsp; LAUNCHING INTO EARLY ACCESS EARLY 2027 &nbsp; / &nbsp; PC &nbsp; / &nbsp; Single-player</div><details id="pc-specs" hidden><summary>PC system requirements</summary><div id="pc-specs-list"></div></details>
 </div>
 <div id="head-back-south" class="hero-trailer" aria-labelledby="hbs-title"><p class="trailer-kicker">New music video · 60 FPS</p><video id="hbs-video" controls playsinline preload="none" poster="/head-back-south/poster.jpg" aria-label="Head Back South by Glue Sniffin Sonuvabitch"></video><h2 id="hbs-title">Head Back South</h2><p>Glue Sniffin Sonuvabitch &nbsp;•&nbsp; Hillbilly Astronauts gameplay and art &nbsp;•&nbsp; Explicit lyrics &nbsp;•&nbsp; 5:16</p><div id="hbsStatus" role="status" hidden>We couldn’t play the video here. Refresh the page to try again.</div><div class="hero-links"><a href="#trailer">Watch the gameplay trailer ↓</a><a href="#clips">More gameplay clips ↓</a></div></div>
+</section>
+<section id="vote" aria-labelledby="vote-title"><div class="tag">You decide</div>
+<h2 id="vote-title">Lunch Lady or Hoarder?</h2>
+<p>One of these two joins the game in our first big update after launch. You pick which one.</p>
+<div class="vote-grid">
+<div class="vote-card"><img src="/vote-lunch-lady.webp" width="900" height="1125" alt="The Lunch Lady: hairnet, stained apron and a giant rusty ladle over one shoulder"><h3>The Lunch Lady</h3><p>A ladle the size of a shovel, a rolling pin on the hip and no patience left. You'll eat what you're served.</p><div class="vote-bar" hidden><i></i><b></b></div><button type="button" data-pick="lunch-lady">Vote Lunch Lady</button></div>
+<div class="vote-card"><img src="/vote-hoarder.webp" width="900" height="1125" alt="The Hoarder: a giant backpack of junk, a claw grabber and a trash can lid shield"><h3>The Hoarder</h3><p>A claw, a trash can lid and a whole yard sale on one back. The HOA wants it gone. The HOA can come and get it.</p><div class="vote-bar" hidden><i></i><b></b></div><button type="button" data-pick="hoarder">Vote Hoarder</button></div>
+</div>
+<p id="vote-status" role="status"></p>
+<p class="vote-note">One vote each, and you can switch it. No email needed. We set one cookie and keep a scrambled code of your connection so nobody can stuff the ballot box.</p>
 </section>
 <section id="trailer" class="band-video" aria-labelledby="trailer-title">
 <div class="tag">Official gameplay trailer &nbsp; / &nbsp; 60 FPS</div>
@@ -184,7 +213,7 @@
 </section>
 <section id=classes><h2>Pick your hillbilly</h2><p>Six classes. Six skill trees. One hell of a mess.</p><div id=faces></div><p id=bio aria-live=polite></p></section>
 <section id=world class=split><div><div class=tag>Explore the holler</div><h2>Greed is the disease.</h2><h3>Neon Appalachia is the experiment.</h3><p>Everybody blames the aliens. Funny thing is, the pills showed up before the ship came down. Follow the money from Sleazy Acres to the mansions of Golden Estates.</p><p>Grab a contract from the local paper, track down a missing possum or take a spin on the Holler Coaster. Keep swinging when the ride starts.</p></div><figure><a id=zoom href="p6.webp" target="_blank" rel="noopener"><img id=shot src=p6.webp alt="Booster in the city"></a><figcaption><button aria-label="Previous screenshot" id=prev>←</button><b id=caption aria-live=polite></b><button aria-label="Next screenshot" id=next>→</button></figcaption></figure></section>
-<section id=loot class=split><h2>Drip Factory<br><span style="color:#fff2cb">Buy once. Earn it all.</span></h2><div><h3>Keep your wallet in your pocket.</h3><p>Skins, pets and mounts cost currency you earn by playing. No microtransactions. The planned $14.99 purchase includes future content updates.</p><p>On the year-one roadmap is a trip to the beach with two new classes: the Beach Bum, and one you get to vote on, the Lunch Lady or the Hoarder. Co-op is also planned. Timing may change.</p></div></section>
+<section id=loot class=split><h2>Drip Factory<br><span style="color:#fff2cb">Buy once. Earn it all.</span></h2><div><h3>Keep your wallet in your pocket.</h3><p>Skins, pets and mounts cost currency you earn by playing. No microtransactions. The planned $14.99 purchase includes future content updates.</p><p>On the year-one roadmap is a trip to the beach with two new classes: the Beach Bum, and one you get to pick: <a href="#vote" style="font:inherit;text-transform:none;color:var(--g);text-decoration:underline">vote for the Lunch Lady or the Hoarder</a>. Co-op is also planned. Timing may change.</p></div></section>
 <section id=diary><div class=tag>FR3ND Studios</div><h2>Dev diary</h2>
 <div class="devlog-videos">
 <h3>Video Dev Diaries</h3>
@@ -212,4 +241,4 @@
 <div class="row launch-links"><a class="btn outline" href="https://x.com/thejustangshow">Follow on X</a><a class="btn outline" href="https://www.youtube.com/@TheJustangShow">Subscribe on YouTube</a><a class="btn outline" data-social="tiktok" hidden>TikTok</a><a class="btn outline" data-social="instagram" hidden>Instagram</a><a class="btn outline" data-social="facebook" hidden>Facebook</a><a class="btn back" href="https://www.kickstarter.com/projects/hillbillyastronauts/hillbilly-astronauts-welcome-to-neon-appalachia">Back us on Kickstarter</a></div>
 </section></main>
 <footer><span>© 2026 FR3ND Studios</span><div class="footer-links"><a href="https://x.com/thejustangshow">X</a><a href="https://www.youtube.com/@TheJustangShow">YouTube</a><a data-social="tiktok" hidden>TikTok</a><a data-social="instagram" hidden>Instagram</a><a data-social="facebook" hidden>Facebook</a><a href="/press.html">Press Kit</a><a href="#game">Back to top</a></div></footer>
-<script src="/main.js?v=wtfn-players"></script><script src="/hbs-player.js?v=2"></script><script src="/launch.js"></script></html>
+<script src="/main.js?v=wtfn-players"></script><script src="/hbs-player.js?v=2"></script><script src="/launch.js"></script><script src="/vote.js"></script></html>

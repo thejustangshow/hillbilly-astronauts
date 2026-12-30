@@ -1,7 +1,8 @@
 {
   "version": 1,
   "include": [
-    "/api/launch-signup"
+    "/api/launch-signup",
+    "/api/class-vote"
   ],
   "exclude": []
 }
